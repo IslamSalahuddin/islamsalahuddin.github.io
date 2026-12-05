@@ -2568,7 +2568,8 @@ button.btn.inactive:focus,
   align-items: center;
   width: 100%;
   max-width: 504px;
-  aspect-ratio: 504 / 566;
+  /* Fixed height tall enough for the tallest LinkedIn embed (~680px at narrow widths), so posts don't scroll */
+  height: 690px;
 }
 
 .recent-updates-section .update-iframe-wrapper iframe {
